@@ -12,7 +12,7 @@ let linearSearch = (arr, target) => {
 }
 
 // Example usage
-const numbers = [10, 25, 30, 45, 50, 65, 70, 85, 90];
+const numbers = [10, 25, 31, 45, 50, 65, 70, 85, 90];
 const target = 45;
 const result = linearSearch(numbers, target);
 
